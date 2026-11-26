@@ -1,116 +1,18 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Embedded Systems · Jan Pfrenger</title>
-    <meta name="description" content="Sensor and display prototypes, a desktop companion in development, and the architecture of a running pace robot.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/style.css?v=20260819d">
-    <link rel="stylesheet" href="/projects.css?v=20260819g">
-    <link rel="canonical" href="https://janpfrenger.com/projects/embedded-systems/">
-    <meta property="og:site_name" content="Jan Pfrenger">
-    <meta property="og:title" content="Embedded Systems · Jan Pfrenger">
-    <meta property="og:description" content="Working sensor and display prototypes, a desktop companion in development, and the architecture of a running pace robot.">
-    <meta property="og:image" content="https://janpfrenger.com/assets/preview-2026.png">
-    <meta property="og:image:alt" content="Jan Pfrenger – Engineering things. Gathering people.">
-    <meta property="og:url" content="https://janpfrenger.com/projects/embedded-systems/">
-    <meta property="og:type" content="website">
-    <meta name="twitter:card" content="summary_large_image">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hardware projects | Jan Pfrenger</title>
+    <link rel="canonical" href="https://janpfrenger.com/projects/">
+    <script>
+        const retiredIdeas = ["#desktop-companion", "#pace-robot"];
+        const section = retiredIdeas.includes(location.hash) ? "projects" : "arduino-eye";
+        location.replace("/projects/#" + section);
+    </script>
+    <noscript><meta http-equiv="refresh" content="0; url=/projects/#arduino-eye"></noscript>
 </head>
-<body class="interior project-detail" data-site="main" data-scene="projects">
-    <div class="page">
-        <header class="header">
-            <a href="/" class="logo" aria-label="Jan Pfrenger, home"><img src="/favicon-32x32.png" alt="" class="logo-mark" width="32" height="32"><span>jan pfrenger</span></a>
-            <nav class="nav-links">
-                <a href="/now">now</a><a href="/about">about</a><a href="/projects" aria-current="page">projects</a><a href="/cv">cv</a><a href="/content">content</a>
-                <button class="theme-btn" id="themeToggle" aria-label="Toggle theme"></button>
-            </nav>
-        </header>
-        <main>
-            <section class="interior-hero detail-hero">
-                <p class="eyebrow">/ projects / embedded systems</p>
-                <h1>Embedded<br><span>experiments.</span></h1>
-                <div class="detail-kicker">
-                    <p class="page-lead">A few working breadboards, a desktop device I'm slowly building, and an idea for a running-pace robot that's still just on paper.</p>
-                </div>
-            </section>
-
-            <section class="detail-summary" aria-label="Project summary">
-                <div class="detail-summary-item"><span>Built with</span><strong>ESP32<br>Raspberry Pi<br>Arduino Nano</strong></div>
-                <div class="detail-summary-item"><span>Built so far</span><strong>Sensors<br>processing<br>display</strong></div>
-                <div class="detail-summary-item"><span>Working on</span><strong>Desktop<br>Companion</strong></div>
-                <div class="detail-summary-item"><span>Early idea</span><strong>Running<br>Pace Robot</strong></div>
-            </section>
-
-            <section class="detail-chapter" id="sensor-prototypes">
-                <header class="detail-chapter-head">
-                    <p class="detail-chapter-no">01 · built &amp; tested</p>
-                    <h2>Sensor &amp; display prototypes</h2>
-                </header>
-                <div class="detail-chapter-copy">
-                    <p>I built and programmed breadboard prototypes that read sensors, process the data, and show the results on a display.</p>
-                    <p>Separately, I used 3D-printed parts, servo motors, and linkages to test the fit and movement of a small eye mechanism.</p>
-                    <p>Photos below show the wiring, the output, and a few mechanical iterations along the way.</p>
-                    <ul class="detail-tech"><li>ESP32</li><li>Raspberry Pi</li><li>Arduino Nano</li><li>sensor integration</li><li>display integration</li><li>servo mechanisms</li><li>3D-printed parts</li></ul>
-                </div>
-                <div class="project-media-grid media-grid-trio">
-                    <figure class="media-slot media-slot-photo media-slot-focus-display media-slot-caption-top"><img src="/assets/projects/embedded/environment-display.jpg" alt="Raspberry Pi Pico 2 breadboard with temperature, humidity, and air-quality sensors connected to a display" width="960" height="1280" loading="lazy"><div class="media-slot-index">SENSOR DISPLAY · WORKING</div><figcaption><strong>Live sensor readout</strong><span>Temperature, humidity, and air-quality values shown on the display.</span></figcaption></figure>
-                    <figure class="media-slot media-slot-photo"><img src="/assets/projects/embedded/pico-2-breadboard.jpg" alt="Close-up of a Raspberry Pi Pico 2 mounted on a breadboard" width="960" height="1280" loading="lazy"><div class="media-slot-index">CONTROLLER · PICO 2</div><figcaption><strong>Pico 2 and wiring</strong><span>The controller and breadboard connections behind the display.</span></figcaption></figure>
-                    <figure class="media-slot media-slot-photo"><img src="/assets/projects/embedded/servo-linkage.jpg" alt="Servo motors and 3D-printed linkages inside an eye mechanism prototype" width="1280" height="720" loading="lazy"><div class="media-slot-index">MECHANISM · SERVOS</div><figcaption><strong>Servo linkage</strong><span>Printed parts and servo motors assembled for a movement test.</span></figcaption></figure>
-                </div>
-                <div class="project-media-grid media-grid-pair">
-                    <figure class="media-slot media-slot-photo"><img src="/assets/projects/embedded/mechanical-iteration.jpg" alt="Disassembled white and red 3D-printed mechanism parts on a wooden table" width="1280" height="960" loading="lazy"><div class="media-slot-index">MECHANISM · DISASSEMBLED</div><figcaption><strong>Parts between tests</strong><span>The printed shell, brackets, and gears taken apart again.</span></figcaption></figure>
-                    <figure class="media-slot media-slot-photo"><img src="/assets/projects/embedded/assembled-eye-module.jpg" alt="Small assembled 3D-printed eye module held in one hand" width="1280" height="960" loading="lazy"><div class="media-slot-index">MECHANISM · ASSEMBLED</div><figcaption><strong>Eye module fit check</strong><span>The printed shell and eye insert assembled.</span></figcaption></figure>
-                </div>
-            </section>
-
-            <section class="detail-chapter" id="desktop-companion">
-                <header class="detail-chapter-head">
-                    <p class="detail-chapter-no">02 · in development</p>
-                    <h2>Desktop Companion</h2>
-                </header>
-                <div class="detail-chapter-copy">
-                    <p>I’m developing a modular desktop device that combines <strong>local sensors, external APIs, and a custom interface</strong>. The complete device is still in development.</p>
-                    <p>Right now I’m working out how the modules communicate, what belongs on the device, and how the interface connects the physical and digital parts.</p>
-                    <ul class="detail-tech"><li>ESP32</li><li>REST APIs</li><li>local sensors</li><li>display UI</li><li>modular architecture</li></ul>
-                </div>
-            </section>
-
-            <section class="detail-chapter lab-shelf" id="bench-experiments">
-                <header class="detail-chapter-head">
-                    <p class="detail-chapter-no">03 · independent experiments</p>
-                    <h2>From the lab shelf</h2>
-                </header>
-                <div class="detail-chapter-copy">
-                    <p>Standalone component tests and hardware exercises. They are <strong>not stages of the projects above</strong>.</p>
-                    <a class="detail-inline-link" href="https://lab.janpfrenger.com" target="_blank" rel="noopener noreferrer">Visit Jan's Lab <span aria-hidden="true">↗</span></a>
-                </div>
-                <div class="project-media-grid media-grid-pair">
-                    <figure class="media-slot media-slot-photo media-slot-focus-upper"><img src="/assets/projects/embedded/component-test-rig.jpg" alt="Temporary breadboard setup connected to an adjustable power supply" width="720" height="1280" loading="lazy"><div class="media-slot-index">BENCH TEST · COMPONENT</div><figcaption><strong>Component test</strong><span>A temporary breadboard setup connected to an adjustable supply.</span></figcaption></figure>
-                    <figure class="media-slot media-slot-photo media-slot-focus-module"><img src="/assets/projects/embedded/xiaoml-camera-module.jpg" alt="XIAOML compact camera module and connector on a wooden desk" width="720" height="1280" loading="lazy"><div class="media-slot-index">CAMERA MODULE · XIAOML</div><figcaption><strong>XIAOML camera module</strong><span>A small camera module I used for embedded computer-vision exercises.</span></figcaption></figure>
-                </div>
-            </section>
-
-            <section class="detail-chapter" id="pace-robot">
-                <header class="detail-chapter-head">
-                    <p class="detail-chapter-no">just an idea, for now</p>
-                    <h2>Running Pace Robot</h2>
-                </header>
-                <div class="detail-chapter-copy">
-                    <p>Idea I keep coming back to: a little robot that paces you on a run. So far that's motor control, encoder feedback, Bluetooth, and some fail-safe logic sketched out on paper — no hardware yet.</p>
-                    <p>Next step is just seeing if a basic drive base moves the way I think it will.</p>
-                </div>
-            </section>
-
-            <section class="detail-next"><p>Next project note</p><a href="/projects/physical-design/">Physical design <span aria-hidden="true">↗</span></a></section>
-        </main>
-        <footer><span>&copy; 2026 jan pfrenger</span><span>karlsruhe, germany</span></footer>
-    </div>
-    <script src="/script.js?v=20260723g"></script>
+<body>
+    <main><p><a href="/projects/#arduino-eye">Hardware projects on the Projects page</a></p></main>
 </body>
 </html>

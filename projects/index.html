@@ -1,210 +1,133 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects · Jan Pfrenger</title>
-    <meta name="description" content="Projects and experiments by Jan Pfrenger: embedded systems, 3D-printed designs, robotics concepts, and community work in Karlsruhe.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/style.css?v=20260819d">
-    <link rel="stylesheet" href="/projects.css?v=20260819g">
-    <link rel="stylesheet" href="/pet.css?v=20260722f">
-    <link rel="canonical" href="https://janpfrenger.com/projects">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projects - Jan Pfrenger</title>
+    <meta name="description" content="What’s on my workbench, a Raspberry Pi 5 from OpenAI’s Physical Builds program, and a four-camera wigglegram I’m designing.">
+    <link rel="canonical" href="https://janpfrenger.com/projects/">
+    <meta property="og:type" content="website">
     <meta property="og:site_name" content="Jan Pfrenger">
-    <meta property="og:title" content="Projects · Jan Pfrenger">
-    <meta property="og:description" content="A collection of Jan's finished projects, work in progress, and early ideas.">
-    <meta property="og:image" content="https://janpfrenger.com/assets/preview-2026.png">
-    <meta property="og:image:type" content="image/png">
+    <meta property="og:title" content="Projects - Jan Pfrenger">
+    <meta property="og:description" content="What’s on my workbench, a Raspberry Pi 5 from OpenAI’s Physical Builds program, and a four-camera wigglegram I’m designing.">
+    <meta property="og:url" content="https://janpfrenger.com/projects/">
+    <meta property="og:image" content="https://janpfrenger.com/assets/photos/share.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Jan Pfrenger – Engineering things. Gathering people.">
-    <meta property="og:url" content="https://janpfrenger.com/projects">
-    <meta property="og:type" content="website">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:alt" content="Jan Pfrenger, mechatronics student in Frankfurt, beside a photograph of the mechanical eye in his hand.">
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Projects - Jan Pfrenger">
+    <meta name="twitter:description" content="What’s on my workbench, a Raspberry Pi 5 from OpenAI’s Physical Builds program, and a four-camera wigglegram I’m designing.">
+    <meta name="twitter:image" content="https://janpfrenger.com/assets/photos/share.jpg">
+    <meta name="twitter:image:alt" content="Jan Pfrenger, mechatronics student in Frankfurt, beside a photograph of the mechanical eye in his hand.">
+    <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="shortcut icon" href="/favicon.ico">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <link rel="manifest" href="/assets/site.webmanifest">
+    <link rel="stylesheet" href="/style.css?v=20261126f">
+    <link rel="stylesheet" href="/projects.css?v=20261126b">
+    <script src="/script.js?v=20261126"></script>
+    <link rel="stylesheet" href="/gallery.css?v=20261126g">
+    <script>
+        (() => {
+            const sections = {
+                "#codex": "codex", "#initiatives-title": "codex", "#berlin-gallery": "codex",
+                "#physical-design": "physical-design", "#physical-design-title": "physical-design", "#prints-gallery": "physical-design",
+                "#yfn": "yfn"
+            };
+            function followMovedSection() {
+                const section = sections[location.hash];
+                if (section) location.replace("/now/#" + section);
+            }
+            followMovedSection();
+            window.addEventListener("hashchange", followMovedSection);
+        })();
+    </script>
 </head>
-<body class="interior project-hub" data-site="main" data-scene="projects">
-    <div class="page">
-        <header class="header">
-            <a href="/" class="logo" aria-label="Jan Pfrenger, home"><img src="/favicon-32x32.png" alt="" class="logo-mark" width="32" height="32"><span>jan pfrenger</span></a>
-            <nav class="nav-links">
-                <a href="/now">now</a>
-                <a href="/about">about</a>
-                <a href="/projects" aria-current="page">projects</a>
-                <a href="/cv">cv</a>
-                <a href="/content">content</a>
-                <button class="theme-btn" id="themeToggle" aria-label="Toggle theme"></button>
-            </nav>
+<body class="projects-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header shell">
+        <a class="brand" href="/" aria-label="Jan Pfrenger, home">
+            <img src="/android-chrome-192x192.png" alt="" width="38" height="38">
+            <span>jan pfrenger</span>
+        </a>
+        <nav aria-label="Main navigation">
+            <a href="/projects/" aria-current="page">Projects</a>
+            <a href="/now/">Now</a>
+            <a href="/about/">About</a>
+            <a href="/cv/">CV</a>
+            <a href="/content/">Content</a>
+        </nav>
+        <button hidden type="button" class="theme-toggle" aria-label="Dark mode" title="Toggle dark mode" aria-pressed="false"><span aria-hidden="true"></span></button>
+    </header>
+    <main id="main" class="shell" tabindex="-1">
+        <header class="page-head" id="projects">
+            <h1>Projects</h1>
         </header>
 
-        <main>
-            <section class="interior-hero project-hero">
-                <p class="eyebrow">/ projects · 2026</p>
-                <h1>Things I’ve<br><span>been making.</span></h1>
-                <div class="project-hero-copy">
-                    <p class="page-lead">Finished pieces, works in progress, and a few early ideas.</p>
-                    <p class="project-scope">objects · circuits · motion · communities</p>
+        <div class="entry-list">
+            <article id="workbench" class="entry photo-story">
+                <div class="photo-story-copy" id="bench-gallery">
+                    <h2 id="rc-cars">On my workbench</h2>
+                    <p>I took apart two remote-control cars and I’m trying to get them running again. Once they work, I want to see if I can get an AI to drive one through a <a class="text-link" href="#physical-builds">Raspberry Pi</a>.</p>
+                    <p>I like taking old electronics apart, too. With a speaker like this one, I’ll follow the wires back to the board and use a multimeter to check where they connect. It’s a fun way to figure out how a circuit works.</p>
                 </div>
-            </section>
-
-            <section class="project-focus design-focus" id="physical-design" aria-labelledby="physical-design-title">
-                <header class="project-focus-head">
-                    <div>
-                        <p class="eyebrow">01 / 3D printing &amp; visual design</p>
-                        <h2 id="physical-design-title">Logo studies<br>in 3D.</h2>
-                    </div>
-                    <p>I rebuilt the OpenAI, Codex, and YFN logos from reference images in Blender, prepared them in Bambu Studio, and printed them on my own printer.</p>
-                </header>
-
-                <div class="maturity-rail design-rail" aria-label="Physical design selection">
-                    <a href="/projects/physical-design/#openai-flower" class="maturity-step">
-                        <span>modelled + printed</span>
-                        <strong>OpenAI flower</strong>
-                        <small>Blender · 3D print</small>
-                    </a>
-                    <a href="/projects/physical-design/#codex-mark" class="maturity-step maturity-step-built">
-                        <span>designed + printed</span>
-                        <strong>Codex mark</strong>
-                        <small>Blender · two-part print</small>
-                    </a>
-                    <a href="/projects/physical-design/#yfn-mark" class="maturity-step">
-                        <span>modelled + printed</span>
-                        <strong>YFN mark</strong>
-                        <small>Blender · 3D print</small>
-                    </a>
-                </div>
-
-                <div class="project-media-grid design-preview-grid" aria-label="Physical design preview">
-                    <figure class="media-slot media-slot-photo media-slot-caption-outside">
-                        <img src="/assets/projects/physical-design/codex-mark-finished.jpg" alt="Hand holding an assembled black and white 3D-printed Codex mark" width="1280" height="960" loading="lazy">
-                        <div class="media-slot-index">CODEX MARK · PHYSICAL RESULT</div>
-                        <figcaption><strong>Finished Codex print</strong><span>A black insert fitted into a separately printed white base.</span></figcaption>
+                <div class="workbench-prints">
+                    <figure class="story-print media-print moving-print">
+                        <video width="960" height="540" autoplay muted loop playsinline controls preload="auto" poster="/assets/photos/servo-bench-test-poster.webp" aria-label="A blue arm turns back and forth on a motor in a gray mount">
+                            <source src="/assets/video/servo-bench-test.mp4?v=silent" type="video/mp4">
+                            <track kind="descriptions" src="/assets/video/servo-bench-test.vtt?v=silent" srclang="en" label="Visual description (English)">
+                            <a href="/assets/video/servo-bench-test.mp4?v=silent">Open the video</a>
+                        </video>
+                        <figcaption>A motor test on my desk.</figcaption>
+                    </figure>
+                    <figure id="arduino-eye" class="story-print media-print">
+                        <img id="eye-gallery" width="1280" height="960" src="/assets/photos/eye.webp" srcset="/assets/photos/eye-640.webp 640w, /assets/photos/eye.webp 1280w" sizes="(max-width: 720px) 45vw, 230px" alt="A hand holds a blue mechanical eye in its printed housing." loading="lazy" decoding="async">
+                        <figcaption id="embedded-systems"><span id="embedded-title">A little eye I put together with an Arduino and servos.</span></figcaption>
+                    </figure>
+                    <figure class="story-print media-print tall-print">
+                        <img width="1087" height="1450" src="/assets/photos/speaker-workbench.webp" srcset="/assets/photos/speaker-workbench-640.webp 480w, /assets/photos/speaker-workbench.webp 1087w" sizes="(max-width: 720px) 45vw, 230px" alt="A dismantled speaker on a wooden desk, with its driver, wiring, circuit board and knobs laid out." loading="lazy" decoding="async">
+                        <figcaption>Parts from a speaker I took apart.</figcaption>
+                    </figure>
+                    <figure class="story-print media-print">
+                        <img width="1280" height="960" src="/assets/photos/desk-phone-interior.webp" srcset="/assets/photos/desk-phone-interior-640.webp 640w, /assets/photos/desk-phone-interior.webp 1280w" sizes="(max-width: 480px) 45vw, 205px" alt="The open back of a cream desk phone, with colored wires running from a green circuit board to a round brass-colored disc." loading="lazy" decoding="async">
+                        <figcaption>Inside the old desk phone I took apart.</figcaption>
                     </figure>
                 </div>
+            </article>
 
-                <div class="project-focus-footer">
-                    <p><span class="live-dot"></span> Three Blender models, printed on my own printer.</p>
-                    <a class="project-action" href="/projects/physical-design/">See the designs and prints <span aria-hidden="true">↗</span></a>
+            <article id="physical-builds" class="entry photo-story single-print">
+                <div class="photo-story-copy">
+                    <h2>Raspberry Pi 5</h2>
+                    <p>I got this Raspberry Pi 5 through OpenAI’s Physical Builds program. I set it up so I can connect to it from my Mac over USB-C.</p>
                 </div>
-            </section>
-
-            <section class="project-focus" id="embedded-systems" aria-labelledby="embedded-title">
-                <header class="project-focus-head">
-                    <div>
-                        <p class="eyebrow">02 / embedded systems &amp; robotics</p>
-                        <h2 id="embedded-title">Embedded systems<br>&amp; robotics.</h2>
-                    </div>
-                    <p>A mix of breadboards, sensors, displays, 3D-printed mechanisms, and one bigger thing I'm still putting together.</p>
-                </header>
-
-                <div class="maturity-rail" style="grid-template-columns: repeat(2, 1fr)" aria-label="Embedded project maturity">
-                    <a href="/projects/embedded-systems/#sensor-prototypes" class="maturity-step maturity-step-built">
-                        <span>01 · built</span>
-                        <strong>Sensor &amp; display prototypes</strong>
-                        <small>ESP32 · Raspberry Pi · Arduino Nano</small>
-                    </a>
-                    <a href="/projects/embedded-systems/#desktop-companion" class="maturity-step maturity-step-building">
-                        <span>02 · in development</span>
-                        <strong>Desktop Companion</strong>
-                        <small>local sensors · REST APIs · custom UI</small>
-                    </a>
-                </div>
-
-                <div class="project-media-grid media-grid-trio" aria-label="Embedded project media">
-                    <figure class="media-slot media-slot-photo media-slot-focus-display media-slot-caption-top">
-                        <img src="/assets/projects/embedded/environment-display.jpg" alt="Raspberry Pi Pico 2 breadboard with environmental sensors and a display showing live readings" width="960" height="1280" loading="lazy">
-                        <div class="media-slot-index">SENSOR DISPLAY · WORKING OUTPUT</div>
-                        <figcaption><strong>Live sensor readout</strong><span>Temperature, humidity, and air-quality values shown on the breadboard display.</span></figcaption>
-                    </figure>
-                    <figure class="media-slot media-slot-photo">
-                        <img src="/assets/projects/embedded/pico-2-breadboard.jpg" alt="Close-up of a Raspberry Pi Pico 2 mounted on a breadboard" width="960" height="1280" loading="lazy">
-                        <div class="media-slot-index">CONTROLLER · PICO 2</div>
-                        <figcaption><strong>Pico 2 and wiring</strong><span>The controller and breadboard connections behind the display.</span></figcaption>
-                    </figure>
-                    <figure class="media-slot media-slot-photo">
-                        <img src="/assets/projects/embedded/assembled-eye-module.jpg" alt="Small assembled 3D-printed eye module held in one hand" width="1280" height="960" loading="lazy">
-                        <div class="media-slot-index">MECHANISM · FIT CHECK</div>
-                        <figcaption><strong>Eye mechanism test</strong><span>The printed shell and eye insert assembled for a fit check.</span></figcaption>
+                <div class="print-set prints-right">
+                    <figure class="story-print media-print tall-print">
+                        <img width="1000" height="1333" src="/assets/photos/physical-builds-kit.webp" srcset="/assets/photos/physical-builds-kit-480.webp 480w, /assets/photos/physical-builds-kit.webp 1000w" sizes="(max-width: 720px) 45vw, 230px" alt="My open kit with a black Codex-branded case, Raspberry Pi Case packaging, and a Build with Codex and Raspberry Pi card." loading="lazy" decoding="async">
+                        <figcaption>My Physical Builds kit when I opened it in October.</figcaption>
                     </figure>
                 </div>
+            </article>
 
-                <div class="project-focus-footer">
-                    <p><span class="live-dot"></span> Also poking at a running-pace robot idea — nothing built yet, just notes.</p>
-                    <a class="project-action" href="/projects/embedded-systems/">See the hardware notes <span aria-hidden="true">↗</span></a>
-                </div>
-            </section>
-
-            <section class="code-strip" aria-label="GitHub projects">
-                <div>
-                    <p class="eyebrow">03 / code</p>
-                    <h2>More on GitHub.</h2>
-                    <p>Older tools, hackathon code, and smaller experiments are listed there rather than presented here as active projects.</p>
-                </div>
-                <a href="https://github.com/JanPfrenger?tab=repositories" target="_blank" rel="noopener noreferrer">Browse repositories <span aria-hidden="true">↗</span></a>
-            </section>
-
-            <section class="initiative-section" aria-labelledby="initiatives-title">
-                <header class="initiative-head">
-                    <p class="eyebrow">04 / communities &amp; programs</p>
-                    <h2 id="initiatives-title">Communities<br>&amp; programs.</h2>
-                    <p>The things I organize alongside the technical projects.</p>
-                </header>
-
-                <div class="initiative-grid">
-                    <article class="initiative-card initiative-card-accent">
-                        <div class="initiative-card-top"><span>Community · Karlsruhe</span><span>2024 – now</span></div>
-                        <div>
-                            <h3>Young Founders<br>Network</h3>
-                            <p>Co-founded the Karlsruhe chapter in 2024. It's become a regular hangout for local founders and builders — more people show up every time.</p>
-                        </div>
-                        <div class="initiative-links">
-                            <a href="/projects/yfn-karlsruhe/">Chapter notes ↗</a>
-                            <a href="https://youngfounders.network/chapter" target="_blank" rel="noopener noreferrer">Official YFN page ↗</a>
-                            <a href="https://luma.com/yfn-karlsruhe" target="_blank" rel="noopener noreferrer">Events ↗</a>
-                        </div>
-                    </article>
-
-                    <article class="initiative-card">
-                        <div class="initiative-card-top"><span>OpenAI · Karlsruhe</span><span>2026 – now</span></div>
-                        <div>
-                            <h3>Codex<br>Ambassador</h3>
-                            <p>Got picked for OpenAI's Codex Ambassador program. Still figuring out what the first Karlsruhe event should look like.</p>
-                        </div>
-                        <div class="initiative-links">
-                            <a href="/projects/codex-karlsruhe/">Ambassador notes ↗</a>
-                            <a href="https://openai.com/codex/" target="_blank" rel="noopener noreferrer">Explore Codex ↗</a>
-                        </div>
-                    </article>
-
-                    <article class="initiative-card initiative-card-small">
-                        <div class="initiative-card-top"><span>Community</span><span>2024 – now</span></div>
-                        <div>
-                            <h3>Eisbaden<br>Karlsruhe</h3>
-                            <p>I organize a weekly cold-water group in Karlsruhe. We meet at local rivers and lakes throughout the year.</p>
-                        </div>
-                        <div class="initiative-links"><a href="https://www.meetup.com/karlsruhe-cold-swimmer/" target="_blank" rel="noopener noreferrer">Meetup ↗</a></div>
-                    </article>
-                </div>
-            </section>
-
-            <section class="project-contact-strip">
-                <p>If you’re working on something interesting, I’d like to hear about it.</p>
-                <a href="https://www.cal.eu/janpfrenger" target="_blank" rel="noopener noreferrer">Tell me about it <span aria-hidden="true">↗</span></a>
-            </section>
-        </main>
-
-        <footer>
-            <span>&copy; 2026 jan pfrenger</span>
-            <span>karlsruhe, germany</span>
-        </footer>
-    </div>
-    <script src="/script.js?v=20260723g"></script>
-    <script src="/pet.js?v=20260722f"></script>
+            <article class="entry" id="wigglegram">
+                <h2>A four-camera wigglegram</h2>
+                <p>I’m designing a camera that takes four pictures at the same instant from slightly different angles. Played in sequence, they make a still scene look like it’s moving. My plan is to use four Raspberry Pi Zero 2 W boards, each with a camera module, and an LCD.</p>
+            </article>
+        </div>
+        <p class="project-footnote" id="hackathon">A little side project from my first HACK//OPS Slopathon was <a href="https://lab.janpfrenger.com/screamy-bird/">Screamy Bird</a>. You yell into your microphone to keep the bird in the air.</p>
+        <noscript><p class="project-footnote">My <a href="/now/#codex">Codex events</a>, <a href="/now/#physical-design">3D-printed cubes</a> and <a href="/now/#yfn">Young Founders Network updates</a> are on Now.</p></noscript>
+    </main>
+    <footer class="site-footer shell">
+        <div class="footer-top">
+            <h2>Get in touch</h2>
+            <nav aria-label="Contact">
+                <a href="https://www.linkedin.com/in/janpfrenger/">LinkedIn <span aria-hidden="true">↗</span></a>
+                <a href="mailto:hello@janpfrenger.com">Email <span aria-hidden="true">↗</span></a>
+                <a href="https://www.cal.eu/janpfrenger">Book a call <span aria-hidden="true">↗</span></a>
+            </nav>
+        </div>
+        <small>© 2026 Jan Pfrenger <span aria-hidden="true">·</span> Frankfurt, Germany</small>
+    </footer>
 </body>
 </html>

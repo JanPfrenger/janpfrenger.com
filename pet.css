@@ -1,101 +1,14 @@
-.page-jan-host {
-  position: relative;
-}
-
+/* The small DeskBreak Coder sits beside the contact links on Home and About. */
+.page-jan-host { position: relative; padding-right: 80px; }
 .page-jan {
-  --jan-x: 0px;
-  position: absolute;
-  z-index: 3;
-  width: clamp(150px, 12.5vw, 188px);
-  aspect-ratio: 192 / 208;
-  opacity: 0;
-  transform: translate(var(--jan-x), 1px) scale(.98);
-  transform-origin: 50% 100%;
-  pointer-events: none;
-  user-select: none;
-  filter: drop-shadow(0 10px 18px rgba(0, 0, 0, .16));
-  transition: opacity .3s ease, transform .45s cubic-bezier(.2, .8, .2, 1);
-  contain: layout paint style;
+    position: absolute; pointer-events: none; right: 3px; bottom: 5px; width: 60px;
+    aspect-ratio: 192 / 208; user-select: none;
 }
-
-.page-jan.is-visible {
-  opacity: .96;
-  transform: translate(var(--jan-x), 1px) scale(1);
-}
-
 .page-jan-sprite {
-  position: absolute;
-  inset: 0;
-  display: block;
-  background-image: url('/assets/pets/deskbreak-coder.webp?v=1');
-  background-repeat: no-repeat;
-  background-size: 800% 900%;
-  background-position: 0 0;
-  image-rendering: auto;
-  will-change: background-position;
+    position: absolute; inset: 0; background: url("/assets/pets/deskbreak-coder-small.webp") no-repeat;
+    background-size: 800% 900%;
 }
-
-.contact-section > .page-jan {
-  right: clamp(8px, 3.4vw, 54px);
-  bottom: clamp(185px, 16vw, 230px);
-}
-
-.interior-contact > .page-jan {
-  right: clamp(14px, 3.5vw, 54px);
-  bottom: -1px;
-  width: clamp(116px, 10vw, 148px);
-}
-
-.directory-grid > .page-jan {
-  --jan-x: -50%;
-  left: 50%;
-  bottom: 100%;
-  width: clamp(132px, 11vw, 168px);
-}
-
-@media (max-width: 780px) {
-  .page-jan {
-    filter: drop-shadow(0 7px 13px rgba(0, 0, 0, .14));
-  }
-
-  .contact-section {
-    padding-bottom: 118px;
-  }
-
-  .contact-section > .page-jan {
-    right: 10px;
-    bottom: 200px;
-    width: clamp(82px, 23vw, 102px);
-  }
-
-  .interior-contact {
-    padding-bottom: 96px;
-  }
-
-  .interior-contact > .page-jan {
-    right: 12px;
-    bottom: -1px;
-    width: clamp(76px, 21vw, 92px);
-  }
-
-  .directory-grid.page-jan-host-directory {
-    margin-top: 96px;
-  }
-
-  .directory-grid > .page-jan {
-    --jan-x: 0px;
-    right: 8px;
-    left: auto;
-    width: clamp(78px, 22vw, 96px);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .page-jan {
-    transition: none;
-  }
-
-  .page-jan-sprite {
-    will-change: auto;
-  }
+@media (max-width: 600px) {
+    .page-jan-host { padding-right: 0; }
+    .page-jan { width: 42px; bottom: auto; top: -28px; }
 }

@@ -27,6 +27,7 @@
   };
   const specialStates = ["wave", "failed", "waiting", "running", "review"];
 
+  let inView = false;
   let animationFrame = 0;
   let stateName = "idle";
   let frameIndex = 0;
@@ -73,7 +74,7 @@
 
   function tick(time) {
     animationFrame = 0;
-    if (document.hidden) return;
+    if (document.hidden || !inView) return;
 
     if (reducedMotion.matches) {
       if (stateName !== "idle" || frameIndex !== 0) setState("idle");
@@ -137,5 +138,19 @@
   });
 
   setState("idle");
-  global.requestAnimationFrame(start);
+  if ("IntersectionObserver" in global) {
+    const observer = new IntersectionObserver(([entry]) => {
+      inView = entry.isIntersecting;
+      if (inView && !document.hidden) {
+        start();
+      } else if (animationFrame) {
+        global.cancelAnimationFrame(animationFrame);
+        animationFrame = 0;
+      }
+    });
+    observer.observe(host);
+  } else {
+    inView = true;
+    start();
+  }
 })(window);

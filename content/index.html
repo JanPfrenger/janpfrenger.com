@@ -1,125 +1,83 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Content I Like · Jan Pfrenger</title>
-    <meta name="description" content="Videos, essays, and projects that made me think differently.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/style.css?v=20260723k">
-    <link rel="stylesheet" href="/pet.css?v=20260722f">
-    <link rel="canonical" href="https://janpfrenger.com/content">
-
-    <meta property="og:site_name" content="Jan Pfrenger" />
-    <meta property="og:title" content="Content I Like · Jan Pfrenger" />
-    <meta property="og:description" content="Videos, essays, and projects that made me think differently." />
-    <meta property="og:image" content="https://janpfrenger.com/assets/preview-2026.png" />
-    <meta property="og:image:type" content="image/png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Jan Pfrenger – Engineering things. Gathering people." />
-    <meta property="og:url" content="https://janpfrenger.com/content" />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Content I Like · Jan Pfrenger" />
-    <meta name="twitter:description" content="Videos, essays, and projects that made me think differently." />
-    <meta name="twitter:image" content="https://janpfrenger.com/assets/preview-2026.png" />
-    <meta name="twitter:image:alt" content="Jan Pfrenger – Engineering things. Gathering people." />
-
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Things I come back to - Jan Pfrenger</title>
+    <meta name="description" content="Joe Barnard, SovietWomble, The Office and Casey Neistat. Some of the things I keep coming back to.">
+    <link rel="canonical" href="https://janpfrenger.com/content/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Jan Pfrenger">
+    <meta property="og:title" content="Things I come back to - Jan Pfrenger">
+    <meta property="og:description" content="Joe Barnard, SovietWomble, The Office and Casey Neistat. Some of the things I keep coming back to.">
+    <meta property="og:url" content="https://janpfrenger.com/content/">
+    <meta property="og:image" content="https://janpfrenger.com/assets/photos/share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:alt" content="Jan Pfrenger, mechatronics student in Frankfurt, beside a photograph of the mechanical eye in his hand.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Things I come back to - Jan Pfrenger">
+    <meta name="twitter:description" content="Joe Barnard, SovietWomble, The Office and Casey Neistat. Some of the things I keep coming back to.">
+    <meta name="twitter:image" content="https://janpfrenger.com/assets/photos/share.jpg">
+    <meta name="twitter:image:alt" content="Jan Pfrenger, mechatronics student in Frankfurt, beside a photograph of the mechanical eye in his hand.">
+    <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="shortcut icon" href="/favicon.ico">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <link rel="manifest" href="/assets/site.webmanifest">
+    <link rel="stylesheet" href="/style.css?v=20261126">
+
+    <script src="/script.js?v=20261126"></script>
 </head>
-<body class="interior" data-site="main" data-scene="content">
-    <div class="page">
-        <header class="header">
-            <a href="/" class="logo" aria-label="Jan Pfrenger, home"><img src="/favicon-32x32.png" alt="" class="logo-mark" width="32" height="32"><span>jan pfrenger</span></a>
-            <nav class="nav-links">
-                <a href="/now">now</a>
-                <a href="/about">about</a>
-                <a href="/projects">projects</a>
-                <a href="/cv">cv</a>
-                <a href="/content" aria-current="page">content</a>
-                <button class="theme-btn" id="themeToggle" aria-label="Toggle theme"></button>
-            </nav>
+<body class="content-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header shell">
+        <a class="brand" href="/" aria-label="Jan Pfrenger, home">
+            <img src="/android-chrome-192x192.png" alt="" width="38" height="38">
+            <span>jan pfrenger</span>
+        </a>
+        <nav aria-label="Main navigation">
+            <a href="/projects/">Projects</a>
+            <a href="/now/">Now</a>
+            <a href="/about/">About</a>
+            <a href="/cv/">CV</a>
+            <a href="/content/" aria-current="page">Content</a>
+        </nav>
+        <button hidden type="button" class="theme-toggle" aria-label="Dark mode" title="Toggle dark mode" aria-pressed="false"><span aria-hidden="true"></span></button>
+    </header>
+    <main id="main" class="shell" tabindex="-1">
+        <header class="page-head">
+          <h1>Things I come back to</h1>
         </header>
-
-        <main>
-            <section class="interior-hero">
-                <p class="eyebrow">/ content</p>
-                <h1>Things that<br><span>stuck.</span></h1>
-                <p class="page-lead">Not a favorites list – things that fascinate me on a personal level, that pulled me in and stuck with me. <span class="accent-text">Green</span> marks the standouts; short notes explain why an entry is here.</p>
-            </section>
-
-            <!-- entry template:
-                 <li><a href="URL" target="_blank" rel="noopener noreferrer">Title</a> <span class="muted">&middot; (XXm)</span></li>
-                 highlighted: <li class="fav"> ...
-                 note: <p class="sub">* note text.</p>  (inside the li)          -->
-
-            <section class="interior-section content-list-section">
-                <h2>Projects</h2>
-                <ul>
-                    <li><a href="https://www.youtube.com/watch?v=Nqxjfp4Gi0k" target="_blank" rel="noopener noreferrer">Salt based PCMs</a> <span class="muted">&middot; (28m)</span></li>
-                    <li class="fav"><a href="https://www.youtube.com/watch?v=Mxd9UVtJ37Y" target="_blank" rel="noopener noreferrer">First Time Firing My New Rocket Propellant</a> <span class="muted">&middot; (27m)</span>
-                        <p class="sub">* Joe Barnard's persistence: build, test, fail, learn, and try again – learning by doing at its best.</p>
-                    </li>
-                    <li><a href="https://www.youtube.com/watch?v=akqcQezTZPA" target="_blank" rel="noopener noreferrer">We Sold Our Startup &amp; Filmed Everything!</a> <span class="muted">&middot; (26m)</span></li>
-                    <li><a href="https://www.youtube.com/watch?v=y7VtSK23_Jg" target="_blank" rel="noopener noreferrer">Chess 2.0</a> <span class="muted">&middot; (14m)</span>
-                        <p class="sub">* an electromagnetic, real-time take on chess – hardware changing the rules of a familiar game.</p>
-                    </li>
-                </ul>
-            </section>
-
-            <section class="interior-section content-list-section">
-                <h2>Video Essays</h2>
-                <ul>
-                    <li class="fav"><a href="https://www.youtube.com/watch?v=PUWg905fGTA" target="_blank" rel="noopener noreferrer">What's so strange about The Forest? (2014)</a> <span class="muted">&middot; (3h 18m)</span>
-                        <p class="sub">* video essay on <a href="https://www.google.com/search?q=the+forest+(video+game)" target="_blank" rel="noopener noreferrer">The Forest</a> about storytelling in survival games and the importance of quality in software dev.</p>
-                    </li>
-                </ul>
-            </section>
-
-            <section class="interior-section content-list-section">
-                <h2>Other</h2>
-                <ul>
-                    <li class="fav"><a href="https://33-prozent.com/" target="_blank" rel="noopener noreferrer">33 Prozent</a> <span class="muted">&middot; (8m)</span>
-                        <p class="sub">* important project by some amazing people from YFN &ndash; still very much relevant today!</p>
-                    </li>
-                    <li><a href="https://www.youtube.com/watch?v=9fa9lVwHHqg" target="_blank" rel="noopener noreferrer">Slaughterbots</a> <span class="muted">&middot; (8m)</span>
-                        <p class="sub">* explores and criticises a future where AI-powered autonomous weapons target individuals and technology turns against humanity. Viewer discretion advised.</p>
-                    </li>
-                    <li class="fav"><a href="https://en.wikipedia.org/wiki/The_Office_(American_TV_series)" target="_blank" rel="noopener noreferrer">The Office (US)</a>
-                        <p class="sub">* my favourite series – a comfort watch with deeper personal meaning to me beyond the comedy.</p>
-                    </li>
-                    <li class="fav"><a href="https://www.youtube.com/watch?v=MnrJzXM7a6o" target="_blank" rel="noopener noreferrer">Steve Jobs introduces iPhone in 2007</a> <span class="muted">&middot; (10m)</span></li>
-                    <li><a href="https://www.youtube.com/watch?v=bJjCxjS7zTo" target="_blank" rel="noopener noreferrer">Tom Platz &amp; David Hoffmann train legs together</a> <span class="muted">&middot; (53m)</span>
-                        <p class="sub">* elite coaching at full intensity – pushing someone far beyond what they thought possible.</p>
-                    </li>
-                    <li><a href="https://www.youtube.com/watch?v=RBrt3D5rG9Q" target="_blank" rel="noopener noreferrer">Mike Tyson Training Francis Ngannou</a> <span class="muted">&middot; (51m)</span>
-                        <p class="sub">* the same fascination in boxing: experience, intensity, and direct coaching in action.</p>
-                    </li>
-                    <li><a href="https://www.google.com/search?q=Come+and+See" target="_blank" rel="noopener noreferrer">Come and See (1985)</a> <span class="muted">&middot; (2h 26m)</span>
-                        <p class="sub">* a devastating anti-war film about trauma and the destruction of a boy's innocence. Disturbing content.</p>
-                    </li>
-                    <li class="fav"><a href="https://www.youtube.com/watch?v=9IiTdSnmS7E" target="_blank" rel="noopener noreferrer">Sisyphus and the Impossible Dream</a> <span class="muted">&middot; (12m)</span>
-                        <p class="sub">* on resilience and discipline &ndash; also you <u>have</u> to watch <a class="fav" href="https://www.youtube.com/watch?v=-jCQerxzF48" target="_blank" rel="noopener noreferrer">DO IT ANYWAY</a> on excuses.</p>
-                    </li>
-                </ul>
-            </section>
-
-            <p class="interior-updated">this list will grow · last updated: august 2026</p>
-        </main>
-
-        <footer>
-            <span>&copy; 2026 jan pfrenger</span>
-            <span>karlsruhe, germany</span>
-        </footer>
-    </div>
-    <script src="/script.js?v=20260723g"></script>
-    <script src="/pet.js?v=20260722f"></script>
+        <div class="entry-list">
+          <article class="entry">
+            <h2><a class="text-link" href="https://bps.space/">Joe Barnard’s BPS.space</a></h2>
+            <p>I like that Joe shows the failed tests. You get to see what he changes before he tries again.</p>
+          </article>
+          <article class="entry">
+            <h2><a class="text-link" href="https://www.youtube.com/watch?v=PUWg905fGTA">What’s so strange about The Forest?</a></h2>
+            <p>SovietWomble spends more than three hours on one survival game. I especially like the sections about how a game tells a story when the player can wander off at any time.</p>
+          </article>
+          <article class="entry">
+            <h2><a class="text-link" href="https://en.wikipedia.org/wiki/The_Office_(American_TV_series)">The Office (US)</a></h2>
+            <p>My favorite show.</p>
+          </article>
+          <article class="entry">
+            <h2><a class="text-link" href="https://www.youtube.com/watch?v=9IiTdSnmS7E">Sisyphus and the Impossible Dream</a></h2>
+            <p>Casey Neistat’s film about trying to run a marathon in under three hours. As a runner, I like seeing how long the same goal can stay with someone.</p>
+          </article>
+        </div>
+    </main>
+    <footer class="site-footer shell">
+        <div class="footer-top">
+            <h2>Get in touch</h2>
+            <nav aria-label="Contact">
+                <a href="https://www.linkedin.com/in/janpfrenger/">LinkedIn <span aria-hidden="true">↗</span></a>
+                <a href="mailto:hello@janpfrenger.com">Email <span aria-hidden="true">↗</span></a>
+                <a href="https://www.cal.eu/janpfrenger">Book a call <span aria-hidden="true">↗</span></a>
+            </nav>
+        </div>
+        <small>© 2026 Jan Pfrenger <span aria-hidden="true">·</span> Frankfurt, Germany</small>
+    </footer>
 </body>
 </html>

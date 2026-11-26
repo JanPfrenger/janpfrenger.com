@@ -1,166 +1,96 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CV · Jan Pfrenger</title>
-    <meta name="description" content="CV of Jan Pfrenger: KIT, hardware and AI projects, project development.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/style.css?v=20260723k">
-    <link rel="stylesheet" href="/pet.css?v=20260722f">
-    <link rel="canonical" href="https://janpfrenger.com/cv">
-
-    <meta property="og:site_name" content="Jan Pfrenger" />
-    <meta property="og:title" content="CV · Jan Pfrenger" />
-    <meta property="og:description" content="KIT, hardware and AI projects, project development." />
-    <meta property="og:image" content="https://janpfrenger.com/assets/preview-2026.png" />
-    <meta property="og:image:type" content="image/png" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Jan Pfrenger – Engineering things. Gathering people." />
-    <meta property="og:url" content="https://janpfrenger.com/cv" />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="CV · Jan Pfrenger" />
-    <meta name="twitter:description" content="KIT, hardware and AI projects, project development." />
-    <meta name="twitter:image" content="https://janpfrenger.com/assets/preview-2026.png" />
-    <meta name="twitter:image:alt" content="Jan Pfrenger – Engineering things. Gathering people." />
-
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CV - Jan Pfrenger</title>
+    <meta name="description" content="My experience in energy infrastructure, practical automation and community organizing, and my mechatronics studies in Frankfurt.">
+    <link rel="canonical" href="https://janpfrenger.com/cv/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Jan Pfrenger">
+    <meta property="og:title" content="CV - Jan Pfrenger">
+    <meta property="og:description" content="My experience in energy infrastructure, practical automation and community organizing, and my mechatronics studies in Frankfurt.">
+    <meta property="og:url" content="https://janpfrenger.com/cv/">
+    <meta property="og:image" content="https://janpfrenger.com/assets/photos/share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:alt" content="Jan Pfrenger, mechatronics student in Frankfurt, beside a photograph of the mechanical eye in his hand.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CV - Jan Pfrenger">
+    <meta name="twitter:description" content="My experience in energy infrastructure, practical automation and community organizing, and my mechatronics studies in Frankfurt.">
+    <meta name="twitter:image" content="https://janpfrenger.com/assets/photos/share.jpg">
+    <meta name="twitter:image:alt" content="Jan Pfrenger, mechatronics student in Frankfurt, beside a photograph of the mechanical eye in his hand.">
+    <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="shortcut icon" href="/favicon.ico">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <link rel="manifest" href="/assets/site.webmanifest">
+    <link rel="stylesheet" href="/style.css?v=20261126c">
+
+    <script src="/script.js?v=20261126"></script>
 </head>
-<body class="interior cv-page" data-site="main" data-scene="cv">
-    <div class="page">
-        <header class="header">
-            <a href="/" class="logo" aria-label="Jan Pfrenger, home"><img src="/favicon-32x32.png" alt="" class="logo-mark" width="32" height="32"><span>jan pfrenger</span></a>
-            <nav class="nav-links">
-                <a href="/now">now</a>
-                <a href="/about">about</a>
-                <a href="/projects">projects</a>
-                <a href="/cv" aria-current="page">cv</a>
-                <a href="/content">content</a>
-                <button class="theme-btn" id="themeToggle" aria-label="Toggle theme"></button>
-            </nav>
+<body class="cv-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header shell">
+        <a class="brand" href="/" aria-label="Jan Pfrenger, home">
+            <img src="/android-chrome-192x192.png" alt="" width="38" height="38">
+            <span>jan pfrenger</span>
+        </a>
+        <nav aria-label="Main navigation">
+            <a href="/projects/">Projects</a>
+            <a href="/now/">Now</a>
+            <a href="/about/">About</a>
+            <a href="/cv/" aria-current="page">CV</a>
+            <a href="/content/">Content</a>
+        </nav>
+        <button hidden type="button" class="theme-toggle" aria-label="Dark mode" title="Toggle dark mode" aria-pressed="false"><span aria-hidden="true"></span></button>
+    </header>
+    <main id="main" class="shell" tabindex="-1">
+        <header class="page-head cv-head">
+          <h1>CV</h1>
+          <p>Jan Pfrenger</p>
+          <a class="cv-link" href="https://www.linkedin.com/in/janpfrenger/">LinkedIn <span aria-hidden="true">↗</span></a>
         </header>
-
-        <main>
-            <section class="interior-hero cv-hero">
-                <p class="eyebrow">/ curriculum vitae</p>
-                <h1>Selected<br><span>work.</span></h1>
-                <p class="page-lead">Jan (Hendrik) Pfrenger &middot; Karlsruhe, Germany</p>
-                <p class="cv-meta"><a href="mailto:hello@janpfrenger.com">hello@janpfrenger.com</a> &middot; <a href="https://www.linkedin.com/in/janpfrenger/" target="_blank" rel="noopener noreferrer">linkedin</a> &middot; <a href="https://github.com/JanPfrenger" target="_blank" rel="noopener noreferrer">github</a></p>
-            </section>
-
-            <div class="cv-section">
-                <h3>Experience</h3>
-                <div class="cv-entry">
-                    <div class="cv-entry-top"><h4>Arteus Energy</h4><span class="cv-date">Feb 2026 &ndash; Jun 2026</span></div>
-                    <p class="cv-role">Working Student, Project Development &amp; Growth &middot; Karlsruhe</p>
-                    <p class="cv-desc">Designed and implemented internal automation workflows using Claude Code, n8n, Make, and REST APIs, reducing manual work in regulatory and project-documentation processes. Structured project data and technical documentation to support regulatory workflows and project execution.</p>
-                </div>
-                <div class="cv-entry cv-highlight">
-                    <div class="cv-entry-top"><h4>Terra One Climate Solutions</h4><span class="cv-date">May 2024 &ndash; Feb 2026</span></div>
-                    <p class="cv-role">Intern &amp; Working Student, Project Development &middot; Berlin / remote</p>
-                    <p class="cv-desc">Coordinated grid-connection workflows for utility-scale battery storage projects across Germany, collaborating with 40+ grid operators and internal teams. Managed 100+ GW of grid-connection applications and analyzed 28+ GW of formal feedback, including 11+ GW of positive grid confirmations. As an early hire, used Python, HubSpot, and Google Workspace to structure project data and improve workflows, earning strong feedback for ownership and consistent delivery.</p>
-                </div>
-                <div class="cv-entry">
-                    <div class="cv-entry-top"><h4>City of Friedberg</h4><span class="cv-date">Oct 2022 &ndash; Present (Seasonal)</span></div>
-                    <p class="cv-role">Group Leader, Children's Summer Program &middot; Friedberg, Hessen</p>
-                    <p class="cv-desc">Lead and supervise groups of 20+ children during a two-week municipal summer program. Handle interpersonal conflicts, individual participant issues, and day-to-day group challenges in a fast-moving environment. Co-organize excursions and the annual closing event, including logistics and technical setup.</p>
-                </div>
-            </div>
-
-            <div class="cv-section">
-                <h3>Projects</h3>
-                <div class="cv-entry cv-highlight">
-                    <div class="cv-entry-top"><h4>Embedded Systems &amp; Robotics Development</h4><span class="cv-date">2026 &ndash; ongoing</span></div>
-                    <p class="cv-role">ESP32 &middot; Raspberry Pi &middot; Arduino Nano &middot; REST APIs &middot; CAD</p>
-                    <p class="cv-desc"><strong>Built:</strong> breadboard-based sensor and display prototypes for real-time data acquisition, processing, and visualization. <strong>In development:</strong> a modular desktop companion integrating local sensors, external APIs, and a custom interface. <strong>Concept development:</strong> requirements and initial architecture for a running pace robot with motor control, encoder feedback, Bluetooth configuration, and fail-safe operation. <a href="/projects/embedded-systems/">Build notes</a>.</p>
-                </div>
-            </div>
-
-            <div class="cv-section">
-                <h3>Extracurricular</h3>
-                <div class="cv-entry cv-highlight">
-                    <div class="cv-entry-top"><h4>OpenAI</h4><span class="cv-date">Jun 2026 &ndash; Present</span></div>
-                    <p class="cv-role">Codex Ambassador Karlsruhe</p>
-                    <p class="cv-desc">Selected for OpenAI's Codex Ambassador program in Karlsruhe. Currently planning the first community formats focused on Codex, AI-assisted software development, and practical automation.</p>
-                </div>
-                <div class="cv-entry">
-                    <div class="cv-entry-top"><h4>Young Founders Network e.V.</h4><span class="cv-date">May 2024 &ndash; Present</span></div>
-                    <p class="cv-role">Co-Initiator &amp; Chapter Lead Karlsruhe</p>
-                    <p class="cv-desc">Co-initiated and lead the Karlsruhe chapter, engaging 100+ students, founders, and developers. Developing partnerships and future formats with Codex, JetBrains, and local collaborators.</p>
-                </div>
-                <div class="cv-entry">
-                    <div class="cv-entry-top"><h4>Eisbaden Karlsruhe</h4><span class="cv-date">Oct 2024 &ndash; Present</span></div>
-                    <p class="cv-role">Organizer &amp; Group Lead</p>
-                    <p class="cv-desc">Took over organizing and leading the community's cold-plunge events; member growth +320% since involvement. Planning a medical study with students from local universities.</p>
-                </div>
-            </div>
-
-            <div class="cv-section">
-                <h3>Education</h3>
-                <div class="cv-entry">
-                    <div class="cv-entry-top"><h4>Karlsruhe Institute of Technology (KIT)</h4><span class="cv-date">2024 &ndash; 2026</span></div>
-                    <p class="cv-role">Coursework toward a B.Sc. in Industrial Engineering</p>
-                    <p class="cv-desc">Relevant coursework: Statistics (R), Mathematics, Operations Research, Java.</p>
-                </div>
-                <div class="cv-entry">
-                    <div class="cv-entry-top"><h4>Burggymnasium Friedberg</h4><span class="cv-date">Jul 2023</span></div>
-                    <p class="cv-role">German Abitur &middot; final grade: 1.7 (1.0 = highest)</p>
-                    <p class="cv-desc">Advanced courses: Chemistry (14/15), English (11/15). Recipient of the GDCh Award for outstanding achievement in chemistry as top of class 2023.</p>
-                </div>
-            </div>
-
-            <div class="cv-section">
-                <h3>Awards</h3>
-                <div class="cv-entry cv-highlight">
-                    <div class="cv-entry-top"><h4>GDCh Prize for Best Graduate in Chemistry</h4><span class="cv-date">Jun 2023</span></div>
-                    <p class="cv-desc">Gesellschaft Deutscher Chemiker e.V., best high school graduate in chemistry 2023.</p>
-                </div>
-            </div>
-
-            <div class="cv-section">
-                <h3>Technical Skills</h3>
-                <div class="cv-tags">
-                    <span class="cv-tag">Python</span>
-                    <span class="cv-tag">Java · foundational</span>
-                    <span class="cv-tag">C/C++ · foundational</span>
-                    <span class="cv-tag">R · foundational</span>
-                    <span class="cv-tag">Git</span>
-                    <span class="cv-tag">REST APIs</span>
-                    <span class="cv-tag">ESP32</span>
-                    <span class="cv-tag">Raspberry Pi</span>
-                    <span class="cv-tag">Arduino Nano</span>
-                    <span class="cv-tag">Sensor integration</span>
-                    <span class="cv-tag">OLED / display integration</span>
-                    <span class="cv-tag">Claude Code</span>
-                    <span class="cv-tag">n8n</span>
-                    <span class="cv-tag">Make</span>
-                    <span class="cv-tag">HubSpot</span>
-                    <span class="cv-tag">Tinkercad</span>
-                    <span class="cv-tag">Bambu Studio</span>
-                    <span class="cv-tag">Blender</span>
-                </div>
-            </div>
-
-            <div class="cv-section">
-                <h3>Languages</h3>
-                <p>German <span class="muted">(native)</span> &middot; English <span class="muted">(C1)</span> &middot; French <span class="muted">(B2)</span></p>
-            </div>
-        </main>
-
-        <footer>
-            <span>&copy; 2026 jan pfrenger</span>
-            <span>karlsruhe, germany</span>
-        </footer>
-    </div>
-    <script src="/script.js?v=20260723g"></script>
-    <script src="/pet.js?v=20260722f"></script>
+        <div class="entry-list">
+          <article class="entry">
+            <h2>Arteus Energy</h2>
+            <p class="meta">Working student, project development &amp; growth · February to June 2026</p>
+            <p>I built internal tools to automate parts of regulatory reporting and project documentation.</p>
+          </article>
+          <article class="entry">
+            <h2>Terra One Climate Solutions</h2>
+            <p class="meta">Intern, then working student in project development · May 2024 to February 2026</p>
+            <p>I coordinated grid-connection applications for utility-scale batteries across Germany. I worked with more than 40 grid operators, tracking their responses to applications totaling over 100 GW.</p>
+          </article>
+          <article class="entry">
+            <h2>City of Friedberg</h2>
+            <p class="meta">Summer program group leader · Seasonal, starting in 2022</p>
+            <p>I supervised groups of more than 20 children over two-week sessions and helped organize excursions and the closing event.</p>
+          </article>
+          <article class="entry">
+            <h2>Community roles</h2>
+            <p>I volunteer as a Codex Ambassador with OpenAI. I joined the Young Founders Network in 2024 and co-founded its Karlsruhe chapter in April 2026. I now help run the member platform and attend YFN events in Hessen. I also organized weekly cold plunges with Eisbaden Karlsruhe.</p>
+          </article>
+          <article class="entry">
+            <h2>Education</h2>
+            <p>I study mechatronics in Frankfurt. I completed my Abitur in 2023 and received the German Chemical Society’s school prize for chemistry.</p>
+          </article>
+          <article class="entry">
+            <h2>Languages</h2>
+            <p>German (native), English (C1), French (B2).</p>
+          </article>
+        </div>
+    </main>
+    <footer class="site-footer shell">
+        <div class="footer-top">
+            <h2>Get in touch</h2>
+            <nav aria-label="Contact">
+                <a href="https://www.linkedin.com/in/janpfrenger/">LinkedIn <span aria-hidden="true">↗</span></a>
+                <a href="mailto:hello@janpfrenger.com">Email <span aria-hidden="true">↗</span></a>
+                <a href="https://www.cal.eu/janpfrenger">Book a call <span aria-hidden="true">↗</span></a>
+            </nav>
+        </div>
+        <small>© 2026 Jan Pfrenger <span aria-hidden="true">·</span> Frankfurt, Germany</small>
+    </footer>
 </body>
 </html>
