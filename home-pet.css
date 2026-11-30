@@ -1,0 +1,15 @@
+.page-jan { display: none; }
+@media (min-width: 900px) and (hover: hover) and (pointer: fine) {
+    /* Jan sits beside the contact links. --jan-w is the width of the character itself;
+       the canvas is larger so the effects have room around him. */
+    .page-jan-host { --jan-w: 144px; position: relative; min-height: 144px; padding-inline-end: 172px; align-items: center; }
+    .page-jan {
+        position: absolute; pointer-events: none; user-select: none;
+        width: calc(var(--jan-w) * 260 / 192); aspect-ratio: 260 / 276;
+        right: calc(var(--jan-w) * -34 / 192);
+        bottom: calc(-7px - var(--jan-w) * 6 / 192);
+    }
+    .page-jan-sprite { display: block; width: 100%; height: 100%; }
+    .page-jan { display: block; }
+}
+@media print { .page-jan { display: none; } }
