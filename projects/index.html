@@ -26,7 +26,7 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <link rel="manifest" href="/assets/site.webmanifest">
     <link rel="stylesheet" href="/style.css?v=20261126f">
-    <link rel="stylesheet" href="/projects.css?v=20261126b">
+    <link rel="stylesheet" href="/projects.css?v=20261130">
     <script src="/script.js?v=20261126"></script>
     <link rel="stylesheet" href="/gallery.css?v=20261126g">
     <script>
@@ -44,6 +44,8 @@
             window.addEventListener("hashchange", followMovedSection);
         })();
     </script>
+    <link rel="stylesheet" href="/photo-preview.css?v=1">
+    <script defer src="/photo-preview.js?v=1"></script>
 </head>
 <body class="projects-page">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -97,15 +99,23 @@
                 </div>
             </article>
 
-            <article id="physical-builds" class="entry photo-story single-print">
+            <article id="physical-builds" class="entry photo-story">
                 <div class="photo-story-copy">
-                    <h2>Raspberry Pi 5</h2>
-                    <p>I got this Raspberry Pi 5 through OpenAI’s Physical Builds program. I set it up so I can connect to it from my Mac over USB-C.</p>
+                    <h2 id="pace-robot">Running pace robot</h2>
+                    <p>I got this Raspberry Pi 5 through OpenAI’s Physical Builds program. I want to use it to build a little robot that drives just ahead of me on the running track at a pace I set.</p>
                 </div>
-                <div class="print-set prints-right">
-                    <figure class="story-print media-print tall-print">
-                        <img width="1000" height="1333" src="/assets/photos/physical-builds-kit.webp" srcset="/assets/photos/physical-builds-kit-480.webp 480w, /assets/photos/physical-builds-kit.webp 1000w" sizes="(max-width: 720px) 45vw, 230px" alt="My open kit with a black Codex-branded case, Raspberry Pi Case packaging, and a Build with Codex and Raspberry Pi card." loading="lazy" decoding="async">
-                        <figcaption>My Physical Builds kit when I opened it in October.</figcaption>
+                <figure class="story-print media-print tall-print pace-kit">
+                    <img width="1000" height="1333" src="/assets/photos/physical-builds-kit.webp" srcset="/assets/photos/physical-builds-kit-480.webp 480w, /assets/photos/physical-builds-kit.webp 1000w" sizes="(max-width: 560px) 30vw, 150px" alt="My open kit with a black Codex-branded case, Raspberry Pi Case packaging, and a Build with Codex and Raspberry Pi card." loading="lazy" decoding="async">
+                    <figcaption>My Physical Builds kit when I opened it in October.</figcaption>
+                </figure>
+                <div class="print-set pace-renders">
+                    <figure class="story-print media-print">
+                        <img width="1672" height="941" src="/assets/photos/pace-robot-design.webp" srcset="/assets/photos/pace-robot-design-640.webp 640w, /assets/photos/pace-robot-design.webp 1672w" sizes="(max-width: 760px) 43vw, 315px" alt="Side view of the pace robot design with a light grey shell, charcoal chassis and lime-green stripe." loading="lazy" decoding="async">
+                        <figcaption>The pace robot design, seen from the side.</figcaption>
+                    </figure>
+                    <figure class="story-print media-print">
+                        <img width="1672" height="941" src="/assets/photos/pace-robot-track.webp" srcset="/assets/photos/pace-robot-track-640.webp 640w, /assets/photos/pace-robot-track.webp 1672w" sizes="(max-width: 760px) 43vw, 315px" alt="Concept render of the robot on a red running track beside a runner. Its rear display reads 4:00 min/km." loading="lazy" decoding="async">
+                        <figcaption>How I picture it on the track.</figcaption>
                     </figure>
                 </div>
             </article>

@@ -1,1 +1,40 @@
 .projects-page .entry { scroll-margin-top: 24px; }
+
+#physical-builds {
+    grid-template-columns: minmax(0, 32rem) minmax(0, 11rem);
+    grid-template-areas: "story kit" "renders renders";
+    justify-content: center;
+    align-items: center;
+    gap: clamp(23px, 3vw, 40px) clamp(16px, 4vw, 60px);
+}
+
+#physical-builds .pace-kit {
+    grid-area: kit;
+    justify-self: center;
+    width: min(90%, 150px);
+    --tilt: 3deg;
+}
+
+#physical-builds .pace-renders {
+    grid-area: renders;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(14px, 3vw, 36px);
+    justify-items: center;
+}
+
+.pace-renders .media-print:not(.photo-expanded) { width: min(94%, 315px); }
+.pace-renders .media-print:nth-child(2) { --tilt: 2deg; }
+.pace-renders .photo-expanded { grid-column: 1 / -1; }
+
+#physical-builds:has(.pace-kit.photo-expanded) {
+    grid-template-areas: "story story" "kit kit" "renders renders";
+}
+#physical-builds .pace-kit.photo-expanded {
+    width: min(100%, 26rem);
+    transform: none;
+}
+
+@media (max-width: 760px) {
+    #physical-builds { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+}

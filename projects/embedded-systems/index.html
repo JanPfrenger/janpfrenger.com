@@ -6,8 +6,11 @@
     <title>Hardware projects | Jan Pfrenger</title>
     <link rel="canonical" href="https://janpfrenger.com/projects/">
     <script>
-        const retiredIdeas = ["#desktop-companion", "#pace-robot"];
-        const section = retiredIdeas.includes(location.hash) ? "projects" : "arduino-eye";
+        const sections = new Map([
+            ["#desktop-companion", "projects"],
+            ["#pace-robot", "pace-robot"]
+        ]);
+        const section = sections.get(location.hash) || "arduino-eye";
         location.replace("/projects/#" + section);
     </script>
     <noscript><meta http-equiv="refresh" content="0; url=/projects/#arduino-eye"></noscript>

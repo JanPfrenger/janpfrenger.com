@@ -3,24 +3,24 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Jan Pfrenger - Mechatronics in Frankfurt</title>
-    <meta name="description" content="I’m Jan, a mechatronics student in Frankfurt. I build hardware projects, work with applied AI, and volunteer as a Codex Ambassador with OpenAI.">
+    <title>Jan Pfrenger - Hardware &amp; Communities</title>
+    <meta name="description" content="I bring people together and take electronics apart. I host Codex events, and right now I’m trying to get the two RC cars on my desk running again.">
     <link rel="canonical" href="https://janpfrenger.com/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Jan Pfrenger">
-    <meta property="og:title" content="Jan Pfrenger - Mechatronics in Frankfurt">
-    <meta property="og:description" content="I’m Jan, a mechatronics student in Frankfurt. I build hardware projects, work with applied AI, and volunteer as a Codex Ambassador with OpenAI.">
+    <meta property="og:title" content="Jan Pfrenger - Hardware &amp; Communities">
+    <meta property="og:description" content="I bring people together and take electronics apart. I host Codex events, and right now I’m trying to get the two RC cars on my desk running again.">
     <meta property="og:url" content="https://janpfrenger.com/">
-    <meta property="og:image" content="https://janpfrenger.com/assets/photos/share.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
+    <meta property="og:image" content="https://janpfrenger.com/assets/jan-photo.jpg">
+    <meta property="og:image:width" content="1868">
+    <meta property="og:image:height" content="1868">
     <meta property="og:image:type" content="image/jpeg">
-    <meta property="og:image:alt" content="Jan Pfrenger, mechatronics student in Frankfurt, beside a photograph of the mechanical eye in his hand.">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Jan Pfrenger - Mechatronics in Frankfurt">
-    <meta name="twitter:description" content="I’m Jan, a mechatronics student in Frankfurt. I build hardware projects, work with applied AI, and volunteer as a Codex Ambassador with OpenAI.">
-    <meta name="twitter:image" content="https://janpfrenger.com/assets/photos/share.jpg">
-    <meta name="twitter:image:alt" content="Jan Pfrenger, mechatronics student in Frankfurt, beside a photograph of the mechanical eye in his hand.">
+    <meta property="og:image:alt" content="Jan Pfrenger outdoors">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Jan Pfrenger - Hardware &amp; Communities">
+    <meta name="twitter:description" content="I bring people together and take electronics apart. I host Codex events, and right now I’m trying to get the two RC cars on my desk running again.">
+    <meta name="twitter:image" content="https://janpfrenger.com/assets/jan-photo.jpg">
+    <meta name="twitter:image:alt" content="Jan Pfrenger outdoors">
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -31,12 +31,32 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Jan Pfrenger",
-        "url": "https://janpfrenger.com/",
-        "sameAs": ["https://www.linkedin.com/in/janpfrenger/", "https://github.com/JanPfrenger"]
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "name": "Jan Pfrenger",
+                "url": "https://janpfrenger.com/"
+            },
+            {
+                "@type": "ProfilePage",
+                "url": "https://janpfrenger.com/",
+                "primaryImageOfPage": {
+                    "@type": "ImageObject",
+                    "url": "https://janpfrenger.com/assets/jan-photo.jpg"
+                },
+                "mainEntity": {
+                    "@type": "Person",
+                    "name": "Jan Pfrenger",
+                    "url": "https://janpfrenger.com/",
+                    "image": "https://janpfrenger.com/assets/jan-photo.jpg",
+                    "sameAs": ["https://www.linkedin.com/in/janpfrenger/", "https://github.com/JanPfrenger"]
+                }
+            }
+        ]
     }
     </script>
+    <link rel="stylesheet" href="/photo-preview.css?v=1">
+    <script defer src="/photo-preview.js?v=1"></script>
 </head>
 <body class="home-page">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -64,7 +84,9 @@
                     <a class="talk-action" href="#contact">Let’s talk <span aria-hidden="true">↓</span></a>
                 </div>
             </div>
-            <img class="intro-portrait" src="/assets/photos/jan.webp" width="500" height="500" alt="Jan Pfrenger outdoors" decoding="async">
+            <figure class="intro-portrait">
+                <img src="/assets/jan-photo.jpg" srcset="/assets/photos/jan.webp 500w, /assets/jan-photo.jpg 1868w" sizes="(max-width: 760px) clamp(88px, 21vw, 155px), 245px" width="500" height="500" alt="Jan Pfrenger outdoors" decoding="async">
+            </figure>
         </header>
 
         <section class="short-story" id="short-version" aria-labelledby="short-heading">
@@ -76,21 +98,21 @@
             </div>
             <div class="story-photos prints-left">
                 <figure class="story-print print-eye">
-                    <img src="/assets/photos/eye-640.webp" width="640" height="480" alt="A hand holding my 3D-printed mechanical eye" loading="lazy">
+                    <img src="/assets/photos/eye.webp" srcset="/assets/photos/eye-640.webp 640w, /assets/photos/eye.webp 1280w" sizes="(max-width: 760px) 42vw, 200px" width="640" height="480" alt="A hand holding my 3D-printed mechanical eye" loading="lazy">
                     <figcaption>The Arduino eye</figcaption>
                 </figure>
                 <figure class="story-print print-hike">
-                    <img src="/assets/photos/ridge-trail-640.webp" width="640" height="480" alt="A trail along a green mountain ridge under a bright sky" loading="lazy">
+                    <img src="/assets/photos/ridge-trail.webp" srcset="/assets/photos/ridge-trail-640.webp 640w, /assets/photos/ridge-trail.webp 1450w" sizes="(max-width: 760px) 42vw, 200px" width="640" height="480" alt="A trail along a green mountain ridge under a bright sky" loading="lazy">
                     <figcaption>Out hiking in May</figcaption>
                 </figure>
             </div>
             <div class="story-photos prints-right">
                 <figure class="story-print print-meetup">
-                    <img src="/assets/photos/frankfurt-640.webp" width="640" height="480" alt="Three of us at DevDay Exchange in Frankfurt" loading="lazy">
+                    <img src="/assets/photos/frankfurt.webp" srcset="/assets/photos/frankfurt-640.webp 640w, /assets/photos/frankfurt.webp 1600w" sizes="(max-width: 760px) 42vw, 200px" width="640" height="480" alt="Three of us at DevDay Exchange in Frankfurt" loading="lazy">
                     <figcaption>DevDay Exchange, Frankfurt</figcaption>
                 </figure>
                 <figure class="story-print print-rooftop">
-                    <img src="/assets/photos/yfn-640.webp" width="640" height="360" alt="People talking on the rooftop as the sun goes down" loading="lazy">
+                    <img src="/assets/photos/yfn.webp" srcset="/assets/photos/yfn-640.webp 640w, /assets/photos/yfn.webp 1600w" sizes="(max-width: 760px) 42vw, 200px" width="640" height="360" alt="People talking on the rooftop as the sun goes down" loading="lazy">
                     <figcaption>After the talks in Karlsruhe</figcaption>
                 </figure>
             </div>
